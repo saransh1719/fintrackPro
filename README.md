@@ -1,33 +1,24 @@
-# FinTechPro 📊
+# FinTechPro
 
-[HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-[CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-[JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-[Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
+A vanilla JavaScript personal finance dashboard for tracking expenses and visualizing budget data.
 
-**[🔴 View Live Project Here](https://saransh1719.github.io/fintrackPro/)**
+**[View Live Demo](https://saransh1719.github.io/fintrackPro/)**
 
-## Overview
-FinTechPro is a modern, responsive web application designed to help users track their personal finances. It allows users to log income and expenses, categorize transactions, and visualize their spending habits in real-time.
+## Motivation
+I built this to strengthen my core front-end skills—specifically DOM manipulation, state management using `localStorage`, and data aggregation—before introducing the complexity of a backend database or a framework like React. 
 
-## Key Features
-- **Dynamic Data Visualization:** Uses Chart.js to automatically render an interactive doughnut chart breaking down expenses by category.
-- **Glassmorphism UI:** Features a premium, modern user interface with frosted glass effects and responsive design.
-- **State Management:** Utilizes the browser's `localStorage` to persist user transaction data between sessions without needing a backend database.
-- **Dark Mode:** Includes a fully functional theme toggler that saves user preferences.
+## Features
+* **Expense Tracking:** Add, categorize, and delete daily transactions.
+* **Dynamic Visuals:** Real-time data visualization using Chart.js.
+* **Persistent Data:** History is saved locally in the browser so data isn't lost on refresh.
+* **UI/UX:** Custom CSS implementation including a fully functional Dark Mode toggle and glassmorphism design elements.
 
-## What I Learned
-Building this project solidified my understanding of:
-- Complex DOM manipulation and state management using Vanilla JavaScript.
-- Data aggregation and array methods (`reduce`, `filter`, `map`) to prepare data for charting.
-- Implementing third-party libraries (Chart.js) via CDN.
-- Advanced CSS techniques including CSS variables, Flexbox, and backdrop-filters.
+## Tech Stack
+* Vanilla JavaScript (ES6+)
+* HTML5 & Custom CSS (Flexbox, CSS Variables)
+* Chart.js (via CDN)
 
-## Local Setup
-If you want to run this project locally:
-1. Clone the repository: `git clone https://github.com/saransh1719/fintrackPro.git`
-2. Open the folder in your code editor.
-3. Open `index.html` in your browser (or use an extension like Live Server).
-
----
-*Built with ❤️ by Saransh*
+## Running Locally
+No build tools required. 
+1. Clone the repo: `git clone https://github.com/saransh1719/fintrackPro.git`
+2. Open `index.html` directly in your browser.
