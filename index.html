@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-wrapper">
+            <div class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#4361ee" />
+                            <stop offset="100%" stop-color="#f72585" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+                <h1>FinTrack Pro</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="#" class="active">Dashboard</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+                <div class="avatar-container">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        
+        <aside class="input-panel">
+            <h2>Add Transaction</h2>
+            <form id="transaction-form">
+                <div class="form-group">
+                    <label for="text">Description</label>
+                    <input type="text" id="text" placeholder="e.g., Groceries, Salary..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="Income">Income (Salary, Freelance, etc.)</option>
+                        <option value="Food">Food & Dining</option>
+                        <option value="Housing">Housing & Rent</option>
+                        <option value="Transportation">Transportation</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Amount (₹)</label>
+                    <input type="number" id="amount" placeholder="-500 for expense, 2000 for income" required>
+                </div>
+
+                <button type="submit" class="btn">Add Transaction</button>
+            </form>
+        </aside>
+
+        <main class="data-panel">
+            <header class="balance-header">
+                <div>
+                    <h3>Total Balance</h3>
+                    <h1 id="balance">₹0.00</h1>
+                </div>
+                <div class="summary-cards">
+                    <div class="card income">
+                        <h4>Income</h4>
+                        <p id="money-plus">+₹0.00</p>
+                    </div>
+                    <div class="card expense">
+                        <h4>Expenses</h4>
+                        <p id="money-minus">-₹0.00</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="visuals-section">
+                <div class="chart-container">
+                    <canvas id="expenseChart"></canvas>
+                </div>
+                
+                <div class="history-container">
+                    <h3>Recent History</h3>
+                    <ul id="list" class="list">
+                        </ul>
+                </div>
+            </section>
+        </main>
+        
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-wrapper">
+            <p>&copy; 2026 FinTrack Pro. Built with ❤️ by Saransh.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
